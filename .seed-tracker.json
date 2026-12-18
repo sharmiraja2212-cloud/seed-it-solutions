@@ -1,5 +1,6 @@
 {
   "version": "2.0.0",
+  "lastSynced": "2026-12-18T04:02:56.775Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -141,8 +142,26 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.23-size-of-integer-in-bytes",
       "lastSolvedAt": "2026-12-17T15:10:31.312Z"
+    },
+    "Q0.8": {
+      "questionId": "Q0.8",
+      "title": "Read and Print Message",
+      "slug": "basic-level-0-datatypes-8",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.8-read-and-print-message",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T04:02:56.775Z"
     }
   },
-  "projects": {},
-  "lastSynced": "2026-12-17T15:10:31.312Z"
+  "projects": {}
 }
