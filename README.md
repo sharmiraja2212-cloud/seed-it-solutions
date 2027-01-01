@@ -4,17 +4,18 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-20%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-11-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-9-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-21%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-11-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-10-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
+- **PYTHON**: 11 solutions
 - **CODE**: 10 solutions
-- **PYTHON**: 10 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2027-01-01 | [Q0.209 - Check Happy Number](./Problems/Level-1/General/Q0.209-check-happy-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.209-check-happy-number) |
 | 2027-01-01 | [Q0.240 - Check Consecutive Elements in Array](./Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array) |
 | 2027-01-01 | [Q0.207 - Check Trimorphic Number](./Problems/Level-1/General/Q0.207-check-trimorphic-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.207-check-trimorphic-number) |
 | 2027-01-01 | [Q268 - Missing Number](./Problems/Level-1/General/Q268-missing-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q268-missing-number) |
@@ -39,7 +40,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (20 Problems)</b></summary>
+<summary><b>Level 1 (21 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · code
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) `Beginner` · code
@@ -58,6 +59,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.23 — Size of Integer in Bytes](./Problems/Level-1/General/Q0.23-size-of-integer-in-bytes) `Easy` · python
 - [Q0.174 — Find Maximum Digit in a Number](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) `Easy` · python
 - [Q0.207 — Check Trimorphic Number](./Problems/Level-1/General/Q0.207-check-trimorphic-number) `Easy` · python
+- [Q0.209 — Check Happy Number](./Problems/Level-1/General/Q0.209-check-happy-number) `Easy` · python
 - [Q0.233 — Count Elements Greater Than All Prior Elements](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) `Easy` · python
 - [Q0.240 — Check Consecutive Elements in Array](./Problems/Level-1/General/Q0.240-check-consecutive-elements-in-array) `Easy` · python
 - [Q268 — Missing Number](./Problems/Level-1/General/Q268-missing-number) `Easy` · python
